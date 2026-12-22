@@ -1,6 +1,6 @@
 # Third party notices
 
-Screen Share TV is Copyright (C) 2026 FilioTech Limited and is licensed under GPL-3.0-or-later. It is combined with the components below, and the combined app is distributed under GPL-3.0.
+Screen Share TV is Copyright (C) 2026 FilioTech Limited. Screen Share TV is licensed under the GNU General Public License, version 3. FilioTech Limited’s own code may also be used under any later version of that licence. The app is combined with the components below, and the combined app is distributed under GPL-3.0.
 
 The `third-party-source` archive on each release contains the exact source of UxPlay, libplist and OpenSSL used for it. `scripts/fetch-deps.sh` also fetches the source of UxPlay, libplist and OpenSSL at the pinned versions. All three are compiled without changes. The full licence texts are in `fireos/app/src/main/assets/licences`, and the app shows them under **About**.
 

@@ -143,7 +143,7 @@ Screen Share TV uses OpenSSL and the `playfair` library included in UxPlay to co
 
 Copyright © 2026 FilioTech Limited
 
-Screen Share TV is free software under the GNU General Public License, version 3 or later. You may use, study, change and share it under those terms. It comes without any warranty. See [LICENSE](LICENSE).
+Screen Share TV is licensed under the GNU General Public License, version 3. FilioTech Limited’s own code may also be used under any later version of that licence. You may use, study, change and share it under those terms. It comes without any warranty. See [LICENSE](LICENSE).
 
 Details of the other open source software in the app are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

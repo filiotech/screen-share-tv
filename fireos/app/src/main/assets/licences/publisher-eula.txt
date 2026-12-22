@@ -7,7 +7,7 @@ Copyright © 2026 FilioTech Limited
 
 This document constitutes the Publisher End User Licence Agreement (Publisher EULA) for Screen Share TV.
 
-Screen Share TV is free and open source software licensed under the GNU General Public License, version 3 or, at your option, any later version (GPL).
+Screen Share TV is licensed under the GNU General Public License, version 3 (GPL). FilioTech Limited’s own code may also be used under any later version of that licence.
 
 The complete licence is included within this application and is available at:
 

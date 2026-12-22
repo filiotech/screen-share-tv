@@ -45,6 +45,7 @@ class StartScreen(
     private val statusDot: View = view.findViewById(R.id.status_dot)
     private val titleView: TextView = text(R.id.page_title, bold)
     private val items: LinearLayout = view.findViewById(R.id.items)
+    private val aboutShade: View = view.findViewById(R.id.about_shade)
     private val nameForm: View = view.findViewById(R.id.name_form)
     private val nameInput = text(R.id.name_input, regular) as EditText
 
@@ -115,6 +116,7 @@ class StartScreen(
             Page.HELP -> listOf(backButton)
             Page.ABOUT -> listOf(backButton, licencesButton)
         }
+        aboutShade.visibility = if (page == Page.ABOUT) View.VISIBLE else View.GONE
         nameForm.visibility = if (page == Page.NAME) View.VISIBLE else View.GONE
         if (page == Page.NAME) {
             nameInput.setText(receiverName)
@@ -173,6 +175,8 @@ class StartScreen(
         row.findViewById<TextView>(R.id.item_detail).apply {
             typeface = regular
             text = item.detail
+            // The licence sentences need the full width of the column.
+            if (page == Page.ABOUT) (parent as View).layoutParams.width = ViewGroup.LayoutParams.MATCH_PARENT
         }
         row.findViewById<TextView>(R.id.item_number).apply {
             visibility = if (number == null) View.GONE else View.VISIBLE

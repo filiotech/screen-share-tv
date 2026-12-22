@@ -31,9 +31,9 @@
 
     <string name="about_title">About this app</string>
     <string name="about_free">Free. No ads. No time limits.</string>
-    <string name="about_free_detail">Published by FilioTech Limited. Developed by Rafal Kukla.\nfiliotech.com</string>
+    <string name="about_free_detail">Published by FilioTech Limited. Developed by Rafal Kukla. filiotech.com</string>
     <string name="about_open_source">Open source</string>
-    <string name="about_open_source_detail">Version %1$s, GNU GPL version 3 or later, without warranty.\nSource code: github.com/filiotech/screen-share-tv</string>
+    <string name="about_open_source_detail">Screen Share TV is licensed under the GNU General Public License, version 3.\nFilioTech Limited’s own code may also be used under any later version of that licence.\nVersion %1$s, without warranty. Source code: github.com/filiotech/screen-share-tv</string>
     <string name="about_disclaimer">Disclaimer</string>
     <string name="about_disclaimer_detail">Independent app, unaffiliated with Apple or Amazon.\niPhone, iPad and AirPlay are trademarks of Apple Inc.</string>
     <string name="licences_button">Open source licences</string>

@@ -1,4 +1,4 @@
-This app is Copyright (c) 2026 FilioTech Limited and is licensed under the GNU General Public License, version 3 or later. It includes the components below, and the combined app is distributed under GPL 3.0.
+This app is Copyright (c) 2026 FilioTech Limited. Screen Share TV is licensed under the GNU General Public License, version 3. FilioTech Limited’s own code may also be used under any later version of that licence. The app includes the components below, and the combined app is distributed under GPL 3.0.
 
 UxPlay protocol library
 github.com/FDH2/UxPlay, commit 05b0275
