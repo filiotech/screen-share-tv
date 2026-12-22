@@ -8,6 +8,6 @@ Screen Share TV does not collect, store or share personal data with FilioTech or
 
 The app uses network access only to be found by your device and to receive its screen.
 
-Questions: https://filiotech.com
+Questions: https://www.filiotech.com
 
 Last updated: 22 December 2026

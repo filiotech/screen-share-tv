@@ -59,6 +59,6 @@ The app includes other open source software. See [THIRD_PARTY_NOTICES.md](THIRD_
 
 ## About
 
-Published by [FilioTech](https://filiotech.com). Developed by Rafal Kukla.
+Published by [FilioTech](https://www.filiotech.com). Developed by Rafal Kukla.
 
 This is an independent project. It was not created or endorsed by Apple or Amazon. AirPlay, FairPlay, iPhone, iPad and Mac are trademarks of Apple Inc. Fire TV is a trademark of Amazon.com, Inc. or its affiliates.
