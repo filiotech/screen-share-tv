@@ -22,8 +22,8 @@ android {
         // Fire OS 6 (Fire TV Stick 4K, 2018) is API 25.
         minSdk = 25
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.1"
 
         ndk {
             // Every Fire TV stick runs a 32-bit userland; arm64 is built as Amazon recommends.

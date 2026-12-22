@@ -1,6 +1,10 @@
 # Privacy policy
 
-Screen Share TV does not collect, store or share personal data with FilioTech or anyone else. It has no accounts, adverts, analytics, cookies or trackers.
+Screen Share TV is published by FilioTech Limited.
+
+## What we do
+
+We do not collect any personal data through the app, and the app does not send any to us or anyone else. We have added no accounts, adverts, analytics, cookies or trackers.
 
 - **Your screen and sound** go from your iPhone, iPad or Mac to your TV over your home network. The app does not record them.
 - **On your TV**, the app keeps the TV name, a random identifier, a security key and which background to show next. Uninstalling the app deletes them.
@@ -8,6 +12,12 @@ Screen Share TV does not collect, store or share personal data with FilioTech or
 
 The app uses network access only to be found by your device and to receive its screen.
 
-Questions: https://www.filiotech.com
+## What Amazon does
+
+If you install the app from the Amazon Appstore, Amazon may add its own code to it and collect information about how apps are downloaded and used. We do not control this. Amazon may give us summary figures, such as the number of downloads. See [Amazon's Privacy Notice](https://www.amazon.co.uk/privacy).
+
+## Contact
+
+FilioTech Limited: https://www.filiotech.com
 
 Last updated: 22 December 2026

@@ -85,17 +85,19 @@ The app or service is probably blocking mirroring for that video. See [Known lim
 
 ## Privacy
 
-The app collects no personal data. Your screen goes to your TV over your home network and is never recorded by the app.
+We collect no personal data. Your screen goes to your TV over your home network and is never recorded by the app.
 
-- No analytics
-- No cookies
-- No trackers
-- No adverts
-- No account
+We have added no:
+
+- analytics
+- cookies
+- trackers
+- adverts
+- accounts
 
 It is totally free, with no time limits. It is also transparent: all the code is here, so anyone can check what the app does.
 
-Read the [privacy policy](PRIVACY.md).
+If you install it from the Amazon Appstore, Amazon may collect its own information about apps. The [privacy policy](PRIVACY.md) explains the difference.
 
 ## How it works
 

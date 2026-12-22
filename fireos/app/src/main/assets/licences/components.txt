@@ -1,4 +1,4 @@
-This app is Copyright (c) 2026 FilioTech and is licensed under the GNU General Public License, version 3 or later. It includes the components below, and the combined app is distributed under GPL 3.0.
+This app is Copyright (c) 2026 FilioTech Limited and is licensed under the GNU General Public License, version 3 or later. It includes the components below, and the combined app is distributed under GPL 3.0.
 
 UxPlay protocol library
 github.com/FDH2/UxPlay, commit 05b0275
@@ -6,27 +6,45 @@ GPL 3.0. Some files are LGPL 2.1 or later, and some are MIT.
 Copyright (c) 2011-2012, 2018 Juho Vähä-Herttua
 Copyright (c) 2014 Joakim Plate
 Copyright (c) 2019 dsafa22
+Copyright (c) 2019 Florian Draschbacher
+Copyright (c) 2020 Jaslo Ziska
 Copyright (c) 2021-2024 F. Duncanh
-With changes by Florian Draschbacher and the UxPlay contributors.
-Includes the playfair library (GPL 3.0).
+With changes by the UxPlay contributors.
+Includes the playfair library by EstebanKubata (GPL 3.0), github.com/EstebanKubata/playfair
 
 libplist 2.8.1
 github.com/libimobiledevice/libplist
-LGPL 2.1 or later. Copyright (c) Nikias Bassen and contributors.
+LGPL 2.1 or later. Some files are MIT.
+Copyright (c) 2009-2026 Nikias Bassen
+Copyright (c) 2010-2015 Martin Szulecki
+Copyright (c) 2008-2010 Jonathan Beck
+Copyright (c) 2008 Zach C.
+Includes libcnary, copyright (c) 2011 Joshua Hill (LGPL 2.1 or later).
 
 OpenSSL 3.5.9
 openssl-library.org
 Apache License 2.0. Copyright (c) The OpenSSL Project Authors.
 
-Kotlin standard library
+Kotlin standard library 2.2.10 and JetBrains annotations 13.0
 kotlinlang.org
 Apache License 2.0. Copyright (c) JetBrains s.r.o. and Kotlin contributors.
 
-csrp
+LLVM C++ runtime (libc++, libc++abi and libunwind), from Android NDK 30
+llvm.org
+Apache License 2.0 with LLVM Exceptions. Copyright (c) the LLVM Project contributors.
+
+DM Sans
+github.com/googlefonts/dm-fonts
+SIL Open Font License 1.1.
+
+csrp, within UxPlay
 Copyright (c) 2010, 2013 Tom Cocagne
-llhttp
+llhttp, within UxPlay
 Copyright Fedor Indutny, 2018
-Both under the MIT License:
+time64, within libplist
+Copyright (c) 2007-2010 Michael G Schwern
+This software originally derived from Paul Sheer's pivotal_gmtime_r.c.
+All three are under the MIT License:
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated documentation files (the
