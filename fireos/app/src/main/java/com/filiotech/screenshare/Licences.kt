@@ -12,6 +12,7 @@ object Licences {
 
     /** Title and file name in assets/licences. */
     private val FILES = listOf(
+        "Publisher licence" to "licences/publisher-eula.txt",
         "Components" to "licences/components.txt",
         "GNU General Public License 3.0" to "licences/gpl-3.0.txt",
         "GNU Lesser General Public License 2.1" to "licences/lgpl-2.1.txt",
