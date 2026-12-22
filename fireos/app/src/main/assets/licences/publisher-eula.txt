@@ -1,22 +1,58 @@
 Publisher licence for Screen Share TV
 
 Publisher: FilioTech Limited, United Kingdom
-Licence: GNU General Public License, version 3 or, at your option, any later version (the "GPL")
+Copyright © 2026 FilioTech Limited
 
-1. Your licence. This is the Publisher EULA for this app. The app is licensed to you under the GPL. The full text is included in the app and at https://www.gnu.org/licenses/gpl-3.0.html
+1. Licence
 
-2. What you may do. You may run the app for any purpose, including commercial use. You may study, copy, change and share it, and share your changed versions, as the GPL allows.
+This document constitutes the Publisher End User Licence Agreement (Publisher EULA) for Screen Share TV.
 
-3. Written permission. FilioTech Limited expressly authorises you, in writing, to modify, reverse engineer, decompile and disassemble the app, to make works based on it, and to pass those works and the app on to others, as the GPL allows. Anyone who receives a copy from you receives the same rights under the GPL.
+Screen Share TV is free and open source software licensed under the GNU General Public License, version 3 or, at your option, any later version (GPL).
 
-4. Source code. The complete source code for this version is available free of charge at https://github.com/filiotech/screen-share-tv/releases
+The complete licence is included within this application and is available at:
 
-5. Other authors. Parts of the app belong to other people and are used under their own open source licences, listed under Components. Their authors license those parts to you directly.
+https://www.gnu.org/licenses/gpl-3.0.html
 
-6. No extra restrictions. Nothing in this document limits your rights under the GPL or under the licences of those parts. If this document and the GPL differ, the GPL applies.
+2. Your rights
 
-7. No warranty. The app is provided without warranty, to the extent the law allows, as set out in sections 15 to 17 of the GPL. Your legal rights as a consumer are not affected.
+You may use this application for any purpose, including personal and commercial use.
 
-8. Names. The GPL does not give permission to use the FilioTech or Screen Share TV names to suggest that FilioTech Limited made or approved a changed version.
+You may study, copy, modify and redistribute the application, including modified versions, in accordance with the GPL.
 
-Software that a store adds to its copy of the app is not covered by this document.
+3. Express written permission
+
+FilioTech Limited expressly authorises you, in writing, to modify, reverse engineer, decompile and disassemble this application, in whole or in part, create derivative works and redistribute the original or modified application in accordance with the GPL.
+
+Anyone receiving a copy of the application receives the same rights directly from the original licensors under the GPL.
+
+4. Source code
+
+The complete corresponding source code for this version is available free of charge at:
+
+https://github.com/filiotech/screen-share-tv/releases
+
+5. Third-party software
+
+This application incorporates open source software developed by other authors.
+
+These components are licensed directly to you by their respective copyright holders under the licences listed in the Components section.
+
+6. No additional restrictions
+
+Nothing in this agreement restricts or reduces your rights under the GPL or any applicable third-party software licence.
+
+In the event of any inconsistency between this agreement and the GPL, the GPL shall prevail.
+
+7. Warranty and liability
+
+This application is provided without warranty to the extent permitted by applicable law, as described in sections 15 to 17 of the GPL.
+
+Your statutory consumer rights remain unaffected.
+
+8. Names and trademarks
+
+The GPL does not grant permission to use the FilioTech or Screen Share TV names in a manner that implies FilioTech Limited developed, approved or endorsed a modified version of this application.
+
+9. Appstore software
+
+Any additional software incorporated by an app distribution platform is outside the scope of this agreement and remains subject to its own applicable licence terms.
