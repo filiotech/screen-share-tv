@@ -28,6 +28,16 @@ I made it for myself first. Now it's free for everyone, and the code is open for
 - No account or registration
 - No analytics or tracking
 
+## Good for
+
+- Photos and videos
+- Presentations and documents
+- Indoor training apps
+- Background scenes, such as a Christmas video or a slideshow used as a screen saver
+- A second display for your Mac
+
+It is not a good choice for fast games. See [Known limits](#known-limits).
+
 ## Getting started
 
 1. Open Screen Share TV on your Fire TV.
@@ -58,7 +68,7 @@ This version is for Fire OS. A version for Fire TV devices with Vega OS is in de
 
 - Some streaming services block mirroring of protected films and programmes, so you may see a black screen. Screen Share TV does not bypass this. Use the service's own Fire TV app instead.
 - Audio-only AirPlay is not supported.
-- There is always a small delay between your device and the TV.
+- There is always a small delay between your device and the TV. I don't recommend it for gaming that needs very low latency and a high refresh rate.
 
 ## Troubleshooting
 
