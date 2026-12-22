@@ -1,64 +1,133 @@
 # Screen Share TV
 
-Show your iPhone, iPad or Mac screen on your Fire TV over Wi-Fi, using the Screen Mirroring button in Control Centre. Photos, videos and apps all work the same way.
+Mirror your iPhone, iPad or Mac screen on your Amazon Fire TV over your home network.
 
-Free. No ads. No time limits.
+Share photos and videos, give a presentation, follow indoor training apps on a bigger screen, or use your TV as a second display for your Mac. It works with the Screen Mirroring button already on your Apple device, so there is nothing else to install on it.
 
-![The start screen, with three steps for connecting an iPhone or iPad](docs/images/start-screen.png)
+**Completely free. No adverts. No subscriptions. No time limits.**
 
-## Using it
+![Screen Share TV start screen with three steps for connecting an iPhone or iPad](docs/images/start-screen.png)
+
+## Why I built this
+
+I'm a keen cyclist and the founder of [Surrey Cycling Club](https://surreycyclingclub.co.uk/), and I train indoors through the winter. I wanted to see my rides on the TV instead of a small phone or iPad screen, and sometimes to use the TV as a second display for my iMac.
+
+I tried several apps, but wanted something simpler: no adverts, no subscription and nothing cutting out halfway through a workout. So I built my own, on top of the excellent work of the UxPlay and RPiPlay developers.
+
+I made it for myself first. Now it's free for everyone, and the code is open for anyone to use or improve.
+
+**Rafal Kukla**
+
+## Features
+
+- Screen mirroring with sound from iPhone, iPad and Mac
+- Extended display for Mac
+- Hardware video decoding, with sound kept in step with the picture
+- Your own name for each TV
+- Simple screens made for the Fire TV remote
+- No account or registration
+- No analytics or tracking
+
+## Getting started
 
 1. Open Screen Share TV on your Fire TV.
-2. Connect your iPhone, iPad or Mac to the same network.
-3. Open Control Centre and tap **Screen Mirroring**.
-4. Choose your TV from the list.
+2. Connect your iPhone, iPad or Mac to the same network as your Fire TV.
+3. Open Control Centre. On a Mac, it is in the menu bar.
+4. Select **Screen Mirroring**.
+5. Choose your TV from the list.
 
-Press **Back** on the TV remote to stop. **Name this TV** changes the name your device shows.
+**To stop,** press **Back** on the Fire TV remote, or stop mirroring in Control Centre.
 
-## Devices
+**To rename your TV,** select **Name this TV** in the app. This helps if you have more than one Fire TV.
 
-The app is built for Fire OS 6 and later. It has been tested on a Fire TV Stick 4K Max (2021, Fire OS 7) with an iPhone, an iPad and an iMac, including the iMac's extended display. Fire TV devices that run Vega OS cannot use this version.
+**To use your TV as a second display,** connect your Mac, then choose the extended display option in its display settings.
 
-Some video services do not allow their films and programmes to be mirrored. Audio-only AirPlay is not supported.
+## Compatibility
 
-## Building
+Screen Share TV is built for Fire TV devices with Fire OS 6 or later.
 
-See [BUILD.md](BUILD.md). The app code is in `fireos/`, and the receiver code and artwork are in `shared/`.
+| Tested with | What was tested |
+|---|---|
+| Fire TV Stick 4K Max (2021), Fire OS 7 | Running the app |
+| iPhone and iPad | Screen mirroring |
+| iMac | Screen mirroring and extended display |
 
-## How it works
+This version is for Fire OS. A version for Fire TV devices with Vega OS is in development.
 
-The protocol library of [UxPlay](https://github.com/FDH2/UxPlay), compiled unchanged, handles the AirPlay session. This project adds discovery on the home network, hardware video decoding, sound kept in step with the picture, and screens made for a TV remote.
+### Known limits
 
-## Credits
+- Some streaming services block mirroring of protected films and programmes, so you may see a black screen. Screen Share TV does not bypass this. Use the service's own Fire TV app instead.
+- Audio-only AirPlay is not supported.
+- There is always a small delay between your device and the TV.
 
-This app exists because of the people who worked on open source AirPlay receivers before it:
+## Troubleshooting
 
-- [UxPlay](https://github.com/FDH2/UxPlay), started by antimof and now developed by F. Duncanh and contributors
-- [RPiPlay](https://github.com/FD-/RPiPlay) by Florian Draschbacher and contributors
-- AirplayServer by dsafa22
-- [ShairPlay](https://github.com/juhovh/shairplay) by Juho Vähä-Herttua and contributors
-- [playfair](https://github.com/EstebanKubata/playfair) by EstebanKubata
+**My TV is not in the list**
 
-They are not involved in this app and do not endorse it. Please report problems with it here, not to them.
+Check that Screen Share TV is open and that both devices are on the same network. Guest networks and some router settings stop devices from finding each other.
 
-## Encryption
+**The picture is delayed or stutters**
 
-The app decrypts the mirroring stream it receives and uses encryption for nothing else. It uses OpenSSL and the `playfair` library included in UxPlay. Rules on encryption software differ between countries, so check yours before you use or share it.
+Use 5 GHz Wi-Fi if you can, move the devices closer to the router, and pause large downloads.
+
+**One video is black, but everything else works**
+
+The app or service is probably blocking mirroring for that video. See [Known limits](#known-limits).
 
 ## Privacy
 
-The app collects no data and has no accounts, analytics or tracking. See the [privacy policy](PRIVACY.md).
+The app collects no personal data. Your screen goes to your TV over your home network and is never recorded by the app. Read the [privacy policy](PRIVACY.md).
+
+## How it works
+
+The protocol library of [UxPlay](https://github.com/FDH2/UxPlay), used unchanged, handles the AirPlay session. Screen Share TV adds what a Fire TV needs: discovery on the home network, hardware video decoding, sound and picture timing, and screens for a TV remote.
+
+## Building from source
+
+See [BUILD.md](BUILD.md).
+
+| Folder | Contents |
+|---|---|
+| `fireos/` | The Fire OS app |
+| `shared/` | Receiver code and artwork |
+| `scripts/` | Tools for fetching the third party source and checking discovery |
+
+## Reporting problems and contributing
+
+Please use [GitHub Issues](https://github.com/filiotech/screen-share-tv/issues). It helps to include:
+
+- your Fire TV model and Fire OS version
+- your Apple device and its software version
+- what happened, and how to make it happen again
+
+Remove personal details before you post. Fixes and test results from other Fire TV models are very welcome. For a larger change, please open an issue first.
+
+## Acknowledgements
+
+Screen Share TV would not exist without the people who built open source AirPlay receivers before it:
+
+- [UxPlay](https://github.com/FDH2/UxPlay), started by antimof and now developed by F. Duncanh and contributors
+- [RPiPlay](https://github.com/FD-/RPiPlay), by Florian Draschbacher and contributors
+- AirplayServer, by dsafa22
+- [ShairPlay](https://github.com/juhovh/shairplay), by Juho Vähä-Herttua and contributors
+- [playfair](https://github.com/EstebanKubata/playfair), by EstebanKubata
+
+Thank you all. These developers are independent of Screen Share TV and do not endorse it, so please report problems with this app here.
+
+## Encryption
+
+Screen Share TV uses OpenSSL and the `playfair` library included in UxPlay to connect to your device and decrypt the stream it sends. It uses encryption for nothing else. Rules on encryption software differ between countries, so check yours before you use or share it.
 
 ## Licence
 
-Copyright (C) 2026 FilioTech Limited
+Copyright © 2026 FilioTech Limited
 
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty. See [LICENSE](LICENSE).
+Screen Share TV is free software under the GNU General Public License, version 3 or later. You may use, study, change and share it under those terms. It comes without any warranty. See [LICENSE](LICENSE).
 
-The app includes other open source software. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Details of the other open source software in the app are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## About
 
-Published by [FilioTech](https://www.filiotech.com). Developed by Rafal Kukla.
+Developed by [Rafal Kukla](https://github.com/rafalkukla) and published by [FilioTech Limited](https://www.filiotech.com/), an independent technology company in Surrey, United Kingdom.
 
-This is an independent project. It was not created or endorsed by Apple or Amazon. AirPlay, FairPlay, iPhone, iPad and Mac are trademarks of Apple Inc. Fire TV is a trademark of Amazon.com, Inc. or its affiliates.
+This is an independent project. It is not affiliated with or endorsed by Apple or Amazon. AirPlay, FairPlay, iPhone, iPad and Mac are trademarks of Apple Inc. Amazon and Fire TV are trademarks of Amazon.com, Inc. or its affiliates.
