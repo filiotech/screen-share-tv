@@ -14,7 +14,7 @@ The app uses network access only to be found by your device and to receive its s
 
 ## What Amazon does
 
-If you install the app from the Amazon Appstore, Amazon may add its own code to it and collect information about how apps are downloaded and used. We do not control this. Amazon may give us summary figures, such as the number of downloads. See [Amazon's Privacy Notice](https://www.amazon.co.uk/privacy).
+If you install the app from the Amazon Appstore, Amazon may add its own code to it and collect information about how apps are downloaded and used. This may include the type of device, its location, and when and for how long an app is open. We do not control this. Amazon may give us summary figures, such as the number of downloads. See [Amazon's Privacy Notice](https://www.amazon.co.uk/privacy).
 
 ## Contact
 
