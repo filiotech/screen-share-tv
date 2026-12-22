@@ -25,8 +25,7 @@ I made it for myself first. Now it's free for everyone, and the code is open for
 - Hardware video decoding, with sound kept in step with the picture
 - Your own name for each TV
 - Simple screens made for the Fire TV remote
-- No account or registration
-- No analytics or tracking
+- Private by design: see [Privacy](#privacy)
 
 ## Good for
 
@@ -86,7 +85,17 @@ The app or service is probably blocking mirroring for that video. See [Known lim
 
 ## Privacy
 
-The app collects no personal data. Your screen goes to your TV over your home network and is never recorded by the app. Read the [privacy policy](PRIVACY.md).
+The app collects no personal data. Your screen goes to your TV over your home network and is never recorded by the app.
+
+- No analytics
+- No cookies
+- No trackers
+- No adverts
+- No account
+
+It is totally free, with no time limits. It is also transparent: all the code is here, so anyone can check what the app does.
+
+Read the [privacy policy](PRIVACY.md).
 
 ## How it works
 
