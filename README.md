@@ -44,13 +44,13 @@ I made it for myself first. Now it's free for everyone, and the code is open for
 
 ## Compatibility
 
-Screen Share TV is built for Fire TV devices with Fire OS 6 or later.
+Screen Share TV is built for Fire TV devices with Fire OS 6 or later. It should work with any iPhone, iPad or Mac that supports AirPlay screen mirroring.
 
 | Tested with | What was tested |
 |---|---|
 | Fire TV Stick 4K Max (2021), Fire OS 7 | Running the app |
 | iPhone and iPad | Screen mirroring |
-| iMac | Screen mirroring and extended display |
+| Mac | Screen mirroring and extended display |
 
 This version is for Fire OS. A version for Fire TV devices with Vega OS is in development.
 
