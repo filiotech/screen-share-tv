@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The SurfaceView sits behind the start screen so decoding can begin on the first frame. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <SurfaceView
+        android:id="@+id/video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <include layout="@layout/start_screen" />
+
+    <TextView
+        android:id="@+id/stats"
+        style="@style/Text.Stats"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="@dimen/safe_horizontal"
+        android:layout_marginTop="@dimen/safe_vertical"
+        android:background="@drawable/bg_stats"
+        android:paddingStart="@dimen/space_m"
+        android:paddingTop="@dimen/space_s"
+        android:paddingEnd="@dimen/space_m"
+        android:paddingBottom="@dimen/space_s"
+        android:visibility="gone" />
+</FrameLayout>

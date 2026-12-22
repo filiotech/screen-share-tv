@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Builds the Fire OS debug APK on GitHub's Ubuntu runners, so no local Android toolchain
+# is needed.
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      NDK_VERSION: "30.0.16248370"
+      CMAKE_VERSION: "3.22.1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install NDK and CMake
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "ndk;${NDK_VERSION}" "cmake;${CMAKE_VERSION}" "platforms;android-36" "build-tools;36.0.0"
+
+      - name: Fetch pinned third party sources
+        run: bash scripts/fetch-deps.sh
+
+      - name: Build OpenSSL for Android
+        # ANDROID_HOME comes from the runner, so only the shell can see it (not the env context).
+        run: ANDROID_NDK_ROOT="$ANDROID_HOME/ndk/$NDK_VERSION" bash fireos/scripts/build-openssl-android.sh
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Build debug APK
+        working-directory: fireos
+        run: ./gradlew --no-daemon :app:assembleDebug
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: screen-share-tv-fireos-debug-apk
+          path: fireos/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

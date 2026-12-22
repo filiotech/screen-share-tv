@@ -1,0 +1,26 @@
+# Third party sources and builds (scripts/fetch-deps.sh, fireos/scripts/build-openssl-android.sh)
+/third_party/
+
+# Gradle and Android
+.gradle/
+.kotlin/
+build/
+/fireos/local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing material never belongs in the repository
+*.jks
+*.keystore
+keystore.properties
+
+# IDEs and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+

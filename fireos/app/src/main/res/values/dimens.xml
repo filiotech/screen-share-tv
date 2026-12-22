@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4dp spacing scale. A 1080p Fire TV screen is 960 x 540 dp. -->
+<resources>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+
+    <dimen name="screen_edge">62dp</dimen>
+
+    <!-- Overscan safe area for TV (5 percent of the screen). -->
+    <dimen name="safe_horizontal">48dp</dimen>
+    <dimen name="safe_vertical">28dp</dimen>
+
+    <dimen name="radius_s">8dp</dimen>
+    <dimen name="radius_m">12dp</dimen>
+
+    <dimen name="text_stats">16sp</dimen>
+    <dimen name="text_body">20sp</dimen>
+</resources>

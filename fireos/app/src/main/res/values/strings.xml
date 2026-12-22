@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Share TV</string>
+
+    <!-- Start screen: the same words as on Vega OS -->
+    <string name="ready_title">Mirror your iPhone or iPad</string>
+    <string name="step_network">Join the same Wi-Fi network</string>
+    <string name="step_network_detail">Your phone or tablet and this TV must share one network.</string>
+    <string name="step_control_centre">Open Control Centre</string>
+    <string name="step_control_centre_detail">Swipe down from the top right of your screen.</string>
+    <string name="step_choose">Tap Screen Mirroring</string>
+    <string name="step_choose_detail">Choose %1$s from the list.</string>
+    <string name="help_button">Need help?</string>
+    <string name="name_button">Name this TV</string>
+    <string name="about_button">About</string>
+    <string name="back_button">Back</string>
+
+    <string name="name_title">Name this TV</string>
+    <string name="name_label">TV name</string>
+    <string name="name_help">Your iPhone or iPad shows this name in Screen Mirroring.</string>
+    <string name="save_button">Save name</string>
+    <string name="automatic_button">Use automatic name</string>
+
+    <string name="help_title">Connection help</string>
+    <string name="help_control_centre">Can’t find Control Centre?</string>
+    <string name="help_control_centre_detail">Swipe down from the top right corner. On iPhones with a Home button, swipe up from the bottom.</string>
+    <string name="help_missing">Can’t see your TV?</string>
+    <string name="help_missing_detail">Connect both devices to the same Wi-Fi network. Guest networks may block screen mirroring.</string>
+    <string name="help_stop">How do I stop mirroring?</string>
+    <string name="help_stop_detail">Press Back on your TV remote, or tap Stop Mirroring in Control Centre.</string>
+
+    <string name="about_title">About this app</string>
+    <string name="about_free">Free. No ads. No time limits.</string>
+    <string name="about_free_detail">Published by FilioTech. Developed by Rafal Kukla.\nfiliotech.com</string>
+    <string name="about_open_source">Open source</string>
+    <string name="about_open_source_detail">Version %1$s, GNU GPL version 3 or later, without warranty.\nSource code: github.com/filiotech/screen-share-tv</string>
+    <string name="about_disclaimer">Disclaimer</string>
+    <string name="about_disclaimer_detail">Independent app, unaffiliated with Apple or Amazon.\niPhone, iPad and AirPlay are trademarks of Apple Inc.</string>
+    <string name="licences_button">Open source licences</string>
+    <string name="licences_close">Close</string>
+
+    <string name="status_starting">Starting</string>
+    <string name="status_ready">Ready to connect</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_connected">Connected to %1$s</string>
+    <string name="status_mirroring">Mirroring</string>
+    <string name="status_error">Not ready</string>
+    <string name="error_title">Mirroring is not available yet</string>
+    <string name="status_no_network">This Fire TV is not connected to a network. Connect it to Wi-Fi or Ethernet, then reopen the app.</string>
+
+    <string name="error_native">This copy of the app is incomplete and cannot receive. Reinstall it.</string>
+    <string name="error_dnssd">The receiver could not prepare its network announcement. Reopen the app.</string>
+    <string name="error_init">The receiver could not start. Reopen the app.</string>
+    <string name="error_identity">The receiver could not create its security key. Reopen the app, or clear its storage.</string>
+    <string name="error_port">The receiver could not open a network port. Restart the Fire TV.</string>
+    <string name="error_advertise">This Fire TV could not announce itself on the network (code %1$d). Restart the Fire TV, then reopen the app.</string>
+
+    <string name="stats_waiting">Collecting statistics…</string>
+</resources>

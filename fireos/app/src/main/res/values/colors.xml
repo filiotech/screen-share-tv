@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colour roles, shared with the Vega OS screens. -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="background">#FF051429</color>
+    <color name="surface">#FF112438</color>
+    <color name="surface_focus">#FF1B3350</color>
+    <color name="outline">#FF7C8896</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFCCDAEA</color>
+    <color name="accent">#FF67EFBF</color>
+    <color name="text_on_light">#FF07182C</color>
+    <color name="scrim">#CC000000</color>
+</resources>

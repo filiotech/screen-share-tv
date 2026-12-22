@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Start, name, help and about pages over a full-screen background. Same measurements as Vega OS. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/start_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <ImageView
+        android:id="@+id/scene"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_edge"
+        android:layout_marginTop="39dp"
+        android:layout_marginEnd="@dimen/screen_edge"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/mark"
+            android:layout_width="42dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="10dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/brand"
+            style="@style/Start.Brand"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/app_name" />
+
+        <ImageView
+            android:id="@+id/status_dot"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginEnd="6dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/status_dot" />
+
+        <TextView
+            android:id="@+id/status"
+            style="@style/Start.Status"
+            android:accessibilityLiveRegion="polite" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="620dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_edge"
+        android:layout_marginTop="115dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/page_title"
+            style="@style/Start.Title"
+            android:accessibilityHeading="true" />
+
+        <LinearLayout
+            android:id="@+id/items"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:id="@+id/name_form"
+            android:layout_width="460dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/name_label"
+                style="@style/Start.ItemTitle"
+                android:labelFor="@id/name_input"
+                android:text="@string/name_label" />
+
+            <TextView
+                android:id="@+id/name_help"
+                style="@style/Start.Detail"
+                android:text="@string/name_help" />
+
+            <EditText
+                android:id="@+id/name_input"
+                style="@style/Start.Field"
+                android:importantForAutofill="no"
+                android:maxLength="40"
+                android:nextFocusDown="@id/save_button" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="@dimen/screen_edge"
+        android:layout_marginBottom="41dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/help_button" style="@style/Start.Button" android:text="@string/help_button" />
+        <Button android:id="@+id/name_button" style="@style/Start.Button" android:text="@string/name_button" />
+        <Button android:id="@+id/about_button" style="@style/Start.Button" android:text="@string/about_button" />
+
+        <Button android:id="@+id/save_button" style="@style/Start.Button" android:text="@string/save_button" />
+        <Button android:id="@+id/automatic_button" style="@style/Start.Button" android:text="@string/automatic_button" />
+        <Button android:id="@+id/back_button" style="@style/Start.Button" android:text="@string/back_button" />
+        <Button android:id="@+id/licences_button" style="@style/Start.Button" android:text="@string/licences_button" />
+    </LinearLayout>
+</FrameLayout>
